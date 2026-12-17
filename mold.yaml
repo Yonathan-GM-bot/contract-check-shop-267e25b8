@@ -9,6 +9,24 @@
         "q:refund-amounts-1"
       ],
       "status": "confirmed"
+    },
+    {
+      "id": "refund-post",
+      "area": "change",
+      "text": "From now on, post every refund in #approvals too.",
+      "sources": [
+        "order:check-change-1"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "change-check-change-1",
+      "area": "change order",
+      "text": "From now on, post every refund in #approvals too.",
+      "sources": [
+        "order:check-change-1"
+      ],
+      "status": "confirmed"
     }
   ],
   "dropped": [],
@@ -71,5 +89,19 @@
     "channel_status": "default",
     "channel_reason": "no channel named; the guide's generic approvals channel"
   },
-  "defaults": []
+  "defaults": [],
+  "changes": [
+    {
+      "order_id": "check-change-1",
+      "text": "From now on, post every refund in #approvals too.",
+      "at": "2026-12-17T09:25:25+00:00",
+      "diff": {
+        "constants": {},
+        "rules": [
+          "refund-post"
+        ],
+        "parsed_by": "model"
+      }
+    }
+  ]
 }
